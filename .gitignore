@@ -1,0 +1,29 @@
+# =============================
+# raw2obsi Git Ignore Rules
+# =============================
+
+# Python cache & virtual env
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+env/
+
+# macOS system
+.DS_Store
+
+# Logs, temporary, results
+*.log
+*.csv
+*.jsonl
+*.json
+last_batch.csv
+batch_results/
+batches/
+
+# API keys / env files
+.env
+.envrc
+
+# IDE / Editor configs
+.vscode/
